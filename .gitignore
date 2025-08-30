@@ -1,0 +1,13 @@
+*.iml
+.gradle
+local.properties
+.idea/
+.run/
+build/
+.DS_Store
+.directory
+/captures
+/testdata
+*.jks
+*.keystore
+secrets.properties
